@@ -1,0 +1,52 @@
+body {
+    font-family: sans-serif;
+}
+h1 {
+text-align:center;
+background-color:royalblue;
+}
+h2{
+text-align:center;
+background:linear-gradient(blue,yellow);
+}
+p{
+text-align:center;
+}
+img {
+width:350px;
+height:300px;
+}
+.items img{
+border-radius:50px;
+border-color:red;
+}
+header {
+background-color:royalblue;
+text-align:center;
+min-height:50px;
+padding:30px 0; 
+}
+nav{
+display:flex;
+align-items:center;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.nav-link{
+text-decoration:none;
+color:black;
+font-size:24px;
+margin:3px 25px;      
+}
+
+main{
+    text-align: center;
+}
+
+.catalog{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+
+}
