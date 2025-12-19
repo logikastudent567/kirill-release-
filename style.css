@@ -1,52 +1,165 @@
 body {
     font-family: sans-serif;
+    padding: 0;
+    margin: 0;
 }
+
+header {
+    color: white;
+    background-color:#4169e1;
+    text-align:center;
+    min-height:50px;
+    padding:30px 0; 
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.nav-link{
+    text-decoration:none;
+    color: black;
+    font-size:24px;
+    margin:3px 25px;      
+}
+
+.nav-link:hover{
+    color: white;
+}
+
 h1 {
-text-align:center;
-background-color:royalblue;
+    text-align:center;
 }
+
 h2{
-text-align:center;
-background:linear-gradient(blue,yellow);
+    text-align:center;    
 }
+
+.sales{
+    color: white;
+    text-shadow: 0 1px 10px blue;
+    padding: 10px;
+    background:linear-gradient(blue,yellow);
+}
+
+.catalog, .work{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
 p{
-text-align:center;
+    text-align:center;
 }
+
 img {
-width:350px;
-height:300px;
+    width:350px;
+    height:300px;
 }
+
+.items{
+    background-color: #6485E8;
+    padding: 5px 20px;
+    border-radius: 15px;
+}
+
+.items:hover .price{
+    color: white;
+    font-weight: 600;
+}
+
+.items p{
+    font-size: 20px;
+}
+
 .items img{
 border-radius:50px;
 border-color:red;
 }
-header {
-background-color:royalblue;
-text-align:center;
-min-height:50px;
-padding:30px 0; 
-}
-nav{
-display:flex;
-align-items:center;
-justify-content:center;
-flex-wrap:wrap;
+
+.review{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    margin: 40px;
+    width: 1000px;
+    font-size: 20px;
 }
 
-.nav-link{
-text-decoration:none;
-color:black;
-font-size:24px;
-margin:3px 25px;      
+.review img{
+    width: 190px;
+    height: 190px;
 }
 
 main{
     text-align: center;
 }
 
-.catalog{
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
+.location p{
+    font-size: 20px;
+}
 
+.location img{
+    width: 450px;
+    height: 400px;
+}
+
+footer{
+    background-color: royalblue;
+    padding: 25px;
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.logo{
+    width: 550px;
+}
+
+.best{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px
+}
+
+.best article p{
+    font-size: 22px;
+    text-shadow: 0 1px 3px grey;
+}
+
+.best article img{
+    box-shadow: 0 1px 7px 3px royalblue;
+}
+
+.work-head{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.whead-left p{
+    font-size: 22px;
+}
+
+.vac{
+    margin-top: 35px; 
+    background-color: #4169e1;
+    padding: 0px 25px 25px 25px;
+}
+
+.vac img{
+    border-radius: 10px;
+}
+
+.vac h2{
+    background-color: white;
+    border-radius: 7px;
+    padding: 7px 0;
 }
